@@ -1,8 +1,0 @@
-build/
-dist/
-*.log
-__pycache__/
-.venv/
-.vscode/
-*.o
-*.exe                             

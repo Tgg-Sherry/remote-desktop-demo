@@ -1,0 +1,29 @@
+build/
+dist/
+*.log
+
+# Python
+__pycache__/
+.venv/
+
+# VS Code local settings
+.vscode/
+
+# Visual Studio local settings and build output
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.suo
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+
+# Native build output
+*.o
+*.exe
+*.aps
